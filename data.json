@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T07:28:59.217680+00:00",
+  "generated_at": "2026-12-25T07:42:48.963568+00:00",
   "paper_start": "2026-01-01",
   "config": {
     "name": "trend_core_v1",
@@ -58,55 +58,55 @@
   "data": {
     "symbol": "BTCUSDT",
     "timeframe": "4h",
-    "bars": 20480,
-    "last_bar": "2026-12-24T04:00:00+00:00",
-    "last_price": 47840.61,
-    "age_hours": 3.5,
+    "bars": 20486,
+    "last_bar": "2026-12-25T04:00:00+00:00",
+    "last_price": 49471.96,
+    "age_hours": 3.7,
     "stale": false,
     "on_backup_source": [
       "okx-swap"
     ]
   },
   "data_sources": {
-    "fetched_at": "2026-12-24T07:28:59.279797+00:00",
+    "fetched_at": "2026-12-25T07:42:49.020941+00:00",
     "timeframes": {
       "1h": {
         "source": "binance-vision-rest",
-        "added": 81861,
+        "added": 81885,
         "notes": [],
-        "rows": 81861,
+        "rows": 81885,
         "tail_refreshed": 0,
         "first": "2017-08-17",
-        "archive_bars": 81853,
-        "last_bar": "2026-12-24 07:00",
+        "archive_bars": 81877,
+        "last_bar": "2026-12-25 07:00",
         "written": true
       },
       "4h": {
         "source": "binance-vision-rest",
-        "added": 20480,
+        "added": 20486,
         "notes": [],
-        "rows": 20480,
+        "rows": 20486,
         "tail_refreshed": 0,
         "first": "2017-08-17",
-        "archive_bars": 20478,
-        "last_bar": "2026-12-24 04:00",
+        "archive_bars": 20484,
+        "last_bar": "2026-12-25 04:00",
         "written": true
       },
       "1d": {
         "source": "binance-vision-rest",
-        "added": 3417,
+        "added": 3418,
         "notes": [],
-        "rows": 3417,
+        "rows": 3418,
         "tail_refreshed": 0,
         "first": "2017-08-17",
-        "archive_bars": 3416,
-        "last_bar": "2026-12-24 00:00",
+        "archive_bars": 3417,
+        "last_bar": "2026-12-25 00:00",
         "written": true
       }
     },
     "funding": {
       "source": "okx-swap",
-      "rows": 278,
+      "rows": 281,
       "notes": [
         "binance-fapi: HTTPError HTTP Error 451: "
       ],
@@ -117,56 +117,56 @@
     "conservative": {
       "profile": "conservative",
       "entry_filters": {},
-      "as_of": "2026-12-24T04:00:00+00:00",
-      "price": 47840.61,
-      "equity": 9411.987395423575,
+      "as_of": "2026-12-25T04:00:00+00:00",
+      "price": 49471.96,
+      "equity": 9411.987395423577,
       "initial_equity": 10000.0,
-      "return_pct": -0.058801260457642446,
+      "return_pct": -0.058801260457642224,
       "position": null,
       "signal": {
         "gates": {
           "breakout": {
             "label": "close > 30-bar high",
             "pass": false,
-            "detail": "47,841 vs 49,588"
+            "detail": "49,472 vs 49,965"
           },
           "regime": {
             "label": "close > EMA100 (4h)",
             "pass": true,
-            "detail": "47,841 vs 47,650"
+            "detail": "49,472 vs 47,806"
           },
           "macro": {
             "label": "daily close > EMA100 (1d)",
             "pass": false,
-            "detail": "47,068 vs 63,366"
+            "detail": "49,213 vs 63,086"
           }
         },
         "ready": false,
-        "atr": 946.71,
-        "atr_pct": 1.98,
-        "rv20": 0.805,
-        "would_stop_at": 45947.19
+        "atr": 992.44,
+        "atr_pct": 2.01,
+        "rv20": 0.809,
+        "would_stop_at": 47487.08
       },
       "stats": {
         "trades": 8,
-        "final_equity": 9411.987395423575,
-        "total_return": -0.058801260457642446,
-        "cagr": -0.050830873150448874,
-        "max_drawdown": -0.06305046387099396,
-        "sharpe": -0.876631182563599,
-        "sortino": -0.3136845287650151,
-        "calmar": -0.8061934842295959,
+        "final_equity": 9411.987395423577,
+        "total_return": -0.058801260457642224,
+        "cagr": -0.05071435653792444,
+        "max_drawdown": -0.06305046387099378,
+        "sharpe": -0.8755988829418594,
+        "sortino": -0.312946157963682,
+        "calmar": -0.8043454944548865,
         "win_rate": 0.25,
-        "profit_factor": 0.43065654928784175,
+        "profit_factor": 0.43065654928784186,
         "avg_r": -0.2153282829168512,
         "expectancy_r": -0.2153282829168512,
         "best_r": 2.922589354504394,
         "worst_r": -1.1161348794764143,
-        "total_fees": 55.315130673578864,
-        "total_funding": 4.162309793275022,
+        "total_fees": 55.31513067357888,
+        "total_funding": 4.162309793275024,
         "avg_bars_held": 23.5,
         "liquidations": 0,
-        "exposure": 0.07389937106918239
+        "exposure": 0.07372549019607844
       },
       "curve": {
         "dates": [
@@ -2313,7 +2313,13 @@
           "2026-12-23 16:00",
           "2026-12-23 20:00",
           "2026-12-24 00:00",
-          "2026-12-24 04:00"
+          "2026-12-24 04:00",
+          "2026-12-24 08:00",
+          "2026-12-24 12:00",
+          "2026-12-24 16:00",
+          "2026-12-24 20:00",
+          "2026-12-25 00:00",
+          "2026-12-25 04:00"
         ],
         "equity": [
           10000.0,
@@ -4459,6 +4465,12 @@
           9411.99,
           9411.99,
           9411.99,
+          9411.99,
+          9411.99,
+          9411.99,
+          9411.99,
+          9411.99,
+          9411.99,
           9411.99
         ]
       },
@@ -4564,56 +4576,56 @@
     "balanced": {
       "profile": "balanced",
       "entry_filters": {},
-      "as_of": "2026-12-24T04:00:00+00:00",
-      "price": 47840.61,
-      "equity": 8259.823398377617,
+      "as_of": "2026-12-25T04:00:00+00:00",
+      "price": 49471.96,
+      "equity": 8259.82339837762,
       "initial_equity": 10000.0,
-      "return_pct": -0.1740176601622383,
+      "return_pct": -0.17401766016223796,
       "position": null,
       "signal": {
         "gates": {
           "breakout": {
             "label": "close > 30-bar high",
             "pass": false,
-            "detail": "47,841 vs 49,588"
+            "detail": "49,472 vs 49,965"
           },
           "regime": {
             "label": "close > EMA100 (4h)",
             "pass": true,
-            "detail": "47,841 vs 47,650"
+            "detail": "49,472 vs 47,806"
           },
           "macro": {
             "label": "daily close > EMA100 (1d)",
             "pass": false,
-            "detail": "47,068 vs 63,366"
+            "detail": "49,213 vs 63,086"
           }
         },
         "ready": false,
-        "atr": 946.71,
-        "atr_pct": 1.98,
-        "rv20": 0.805,
-        "would_stop_at": 45947.19
+        "atr": 992.44,
+        "atr_pct": 2.01,
+        "rv20": 0.809,
+        "would_stop_at": 47487.08
       },
       "stats": {
         "trades": 8,
-        "final_equity": 8259.823398377617,
-        "total_return": -0.1740176601622383,
-        "cagr": -0.15174904225062769,
-        "max_drawdown": -0.17712635226846124,
-        "sharpe": -0.8812442751311932,
-        "sortino": -0.31248898500487854,
-        "calmar": -0.8567276427655978,
+        "final_equity": 8259.82339837762,
+        "total_return": -0.17401766016223796,
+        "cagr": -0.1514204984552563,
+        "max_drawdown": -0.17712635226846118,
+        "sharpe": -0.8802065394060756,
+        "sortino": -0.3117534283512771,
+        "calmar": -0.8548727872279339,
         "win_rate": 0.25,
-        "profit_factor": 0.41207612145314493,
-        "avg_r": -0.21532828291685127,
-        "expectancy_r": -0.21532828291685127,
-        "best_r": 2.9225893545043937,
+        "profit_factor": 0.41207612145314515,
+        "avg_r": -0.21532828291685122,
+        "expectancy_r": -0.21532828291685122,
+        "best_r": 2.922589354504394,
         "worst_r": -1.1161348794764143,
-        "total_fees": 157.0674220350584,
-        "total_funding": 11.646170862079222,
+        "total_fees": 157.06742203505846,
+        "total_funding": 11.64617086207923,
         "avg_bars_held": 23.5,
         "liquidations": 0,
-        "exposure": 0.07389937106918239
+        "exposure": 0.07372549019607844
       },
       "curve": {
         "dates": [
@@ -6760,7 +6772,13 @@
           "2026-12-23 16:00",
           "2026-12-23 20:00",
           "2026-12-24 00:00",
-          "2026-12-24 04:00"
+          "2026-12-24 04:00",
+          "2026-12-24 08:00",
+          "2026-12-24 12:00",
+          "2026-12-24 16:00",
+          "2026-12-24 20:00",
+          "2026-12-25 00:00",
+          "2026-12-25 04:00"
         ],
         "equity": [
           10000.0,
@@ -8906,6 +8924,12 @@
           8259.82,
           8259.82,
           8259.82,
+          8259.82,
+          8259.82,
+          8259.82,
+          8259.82,
+          8259.82,
+          8259.82,
           8259.82
         ]
       },
@@ -9011,8 +9035,8 @@
     "aggressive": {
       "profile": "aggressive",
       "entry_filters": {},
-      "as_of": "2026-12-24T04:00:00+00:00",
-      "price": 47840.61,
+      "as_of": "2026-12-25T04:00:00+00:00",
+      "price": 49471.96,
       "equity": 7156.3054836857955,
       "initial_equity": 10000.0,
       "return_pct": -0.28436945163142047,
@@ -9022,45 +9046,45 @@
           "breakout": {
             "label": "close > 30-bar high",
             "pass": false,
-            "detail": "47,841 vs 49,588"
+            "detail": "49,472 vs 49,965"
           },
           "regime": {
             "label": "close > EMA100 (4h)",
             "pass": true,
-            "detail": "47,841 vs 47,650"
+            "detail": "49,472 vs 47,806"
           },
           "macro": {
             "label": "daily close > EMA100 (1d)",
             "pass": false,
-            "detail": "47,068 vs 63,366"
+            "detail": "49,213 vs 63,086"
           }
         },
         "ready": false,
-        "atr": 946.71,
-        "atr_pct": 1.98,
-        "rv20": 0.805,
-        "would_stop_at": 45947.19
+        "atr": 992.44,
+        "atr_pct": 2.01,
+        "rv20": 0.809,
+        "would_stop_at": 47487.08
       },
       "stats": {
         "trades": 8,
         "final_equity": 7156.3054836857955,
         "total_return": -0.28436945163142047,
-        "cagr": -0.2502628139923351,
+        "cagr": -0.24975452714830093,
         "max_drawdown": -0.28436945163142047,
-        "sharpe": -0.8874993831073953,
-        "sortino": -0.3117244997472331,
-        "calmar": -0.8800622308640522,
+        "sharpe": -0.8864542762188686,
+        "sortino": -0.3109907425881578,
+        "calmar": -0.8782748136815168,
         "win_rate": 0.25,
-        "profit_factor": 0.3939902834314531,
-        "avg_r": -0.21532828291685122,
-        "expectancy_r": -0.21532828291685122,
+        "profit_factor": 0.3939902834314533,
+        "avg_r": -0.21532828291685116,
+        "expectancy_r": -0.21532828291685116,
         "best_r": 2.922589354504394,
         "worst_r": -1.1161348794764145,
         "total_fees": 246.7093889722696,
-        "total_funding": 17.96687521085459,
+        "total_funding": 17.966875210854596,
         "avg_bars_held": 23.5,
         "liquidations": 0,
-        "exposure": 0.07389937106918239
+        "exposure": 0.07372549019607844
       },
       "curve": {
         "dates": [
@@ -11207,7 +11231,13 @@
           "2026-12-23 16:00",
           "2026-12-23 20:00",
           "2026-12-24 00:00",
-          "2026-12-24 04:00"
+          "2026-12-24 04:00",
+          "2026-12-24 08:00",
+          "2026-12-24 12:00",
+          "2026-12-24 16:00",
+          "2026-12-24 20:00",
+          "2026-12-25 00:00",
+          "2026-12-25 04:00"
         ],
         "equity": [
           10000.0,
@@ -13353,6 +13383,12 @@
           7156.31,
           7156.31,
           7156.31,
+          7156.31,
+          7156.31,
+          7156.31,
+          7156.31,
+          7156.31,
+          7156.31,
           7156.31
         ]
       },
@@ -13461,8 +13497,8 @@
         "min_thrust_atr": 0.5,
         "min_dvol_ratio": 1.25
       },
-      "as_of": "2026-12-24T04:00:00+00:00",
-      "price": 47840.61,
+      "as_of": "2026-12-25T04:00:00+00:00",
+      "price": 49471.96,
       "equity": 11494.624481607389,
       "initial_equity": 10000.0,
       "return_pct": 0.14946244816073895,
@@ -13472,55 +13508,55 @@
           "breakout": {
             "label": "close > 30-bar high",
             "pass": false,
-            "detail": "47,841 vs 49,588"
+            "detail": "49,472 vs 49,965"
           },
           "regime": {
             "label": "close > EMA100 (4h)",
             "pass": true,
-            "detail": "47,841 vs 47,650"
+            "detail": "49,472 vs 47,806"
           },
           "macro": {
             "label": "daily close > EMA100 (1d)",
             "pass": false,
-            "detail": "47,068 vs 63,366"
+            "detail": "49,213 vs 63,086"
           },
           "thrust": {
             "label": "breakout clears channel by 0.5 x ATR",
             "pass": false,
-            "detail": "-1.85 vs 0.5 ATR"
+            "detail": "-0.50 vs 0.5 ATR"
           },
           "volume": {
             "label": "prior-day volume >= 1.25x its 20d mean",
             "pass": false,
-            "detail": "0.59x vs 1.25x"
+            "detail": "0.89x vs 1.25x"
           }
         },
         "ready": false,
-        "atr": 946.71,
-        "atr_pct": 1.98,
-        "rv20": 0.805,
-        "would_stop_at": 45947.19
+        "atr": 992.44,
+        "atr_pct": 2.01,
+        "rv20": 0.809,
+        "would_stop_at": 47487.08
       },
       "stats": {
         "trades": 1,
         "final_equity": 11494.624481607389,
         "total_return": 0.14946244816073895,
-        "cagr": 0.12739701615191534,
-        "max_drawdown": -0.06405178951109583,
-        "sharpe": 1.147198749257699,
-        "sortino": 0.3376647956096714,
-        "calmar": 1.9889688816554623,
+        "cagr": 0.1270789720543395,
+        "max_drawdown": -0.06405178951109597,
+        "sharpe": 1.1458474985014035,
+        "sortino": 0.33686997851525835,
+        "calmar": 1.9840034607046388,
         "win_rate": 1.0,
         "profit_factor": null,
         "avg_r": 2.922589354504394,
         "expectancy_r": 2.922589354504394,
         "best_r": 2.922589354504394,
         "worst_r": 2.922589354504394,
-        "total_fees": 19.673790554613774,
+        "total_fees": 19.67379055461378,
         "total_funding": 0.0,
         "avg_bars_held": 63.0,
         "liquidations": 0,
-        "exposure": 0.024764150943396228
+        "exposure": 0.024705882352941175
       },
       "curve": {
         "dates": [
@@ -15667,7 +15703,13 @@
           "2026-12-23 16:00",
           "2026-12-23 20:00",
           "2026-12-24 00:00",
-          "2026-12-24 04:00"
+          "2026-12-24 04:00",
+          "2026-12-24 08:00",
+          "2026-12-24 12:00",
+          "2026-12-24 16:00",
+          "2026-12-24 20:00",
+          "2026-12-25 00:00",
+          "2026-12-25 04:00"
         ],
         "equity": [
           10000.0,
@@ -17813,6 +17855,12 @@
           11494.62,
           11494.62,
           11494.62,
+          11494.62,
+          11494.62,
+          11494.62,
+          11494.62,
+          11494.62,
+          11494.62,
           11494.62
         ]
       },
@@ -17837,8 +17885,8 @@
         "min_thrust_atr": 0.5,
         "min_dvol_ratio": 1.25
       },
-      "as_of": "2026-12-24T04:00:00+00:00",
-      "price": 47840.61,
+      "as_of": "2026-12-25T04:00:00+00:00",
+      "price": 49471.96,
       "equity": 13736.561204018468,
       "initial_equity": 10000.0,
       "return_pct": 0.3736561204018467,
@@ -17848,55 +17896,55 @@
           "breakout": {
             "label": "close > 30-bar high",
             "pass": false,
-            "detail": "47,841 vs 49,588"
+            "detail": "49,472 vs 49,965"
           },
           "regime": {
             "label": "close > EMA100 (4h)",
             "pass": true,
-            "detail": "47,841 vs 47,650"
+            "detail": "49,472 vs 47,806"
           },
           "macro": {
             "label": "daily close > EMA100 (1d)",
             "pass": false,
-            "detail": "47,068 vs 63,366"
+            "detail": "49,213 vs 63,086"
           },
           "thrust": {
             "label": "breakout clears channel by 0.5 x ATR",
             "pass": false,
-            "detail": "-1.85 vs 0.5 ATR"
+            "detail": "-0.50 vs 0.5 ATR"
           },
           "volume": {
             "label": "prior-day volume >= 1.25x its 20d mean",
             "pass": false,
-            "detail": "0.59x vs 1.25x"
+            "detail": "0.89x vs 1.25x"
           }
         },
         "ready": false,
-        "atr": 946.71,
-        "atr_pct": 1.98,
-        "rv20": 0.805,
-        "would_stop_at": 45947.19
+        "atr": 992.44,
+        "atr_pct": 2.01,
+        "rv20": 0.809,
+        "would_stop_at": 47487.08
       },
       "stats": {
         "trades": 1,
         "final_equity": 13736.561204018468,
         "total_return": 0.3736561204018467,
-        "cagr": 0.3142929193946309,
-        "max_drawdown": -0.12568252670739444,
-        "sharpe": 1.2753258647921024,
-        "sortino": 0.3953100374912183,
-        "calmar": 2.500689058601968,
+        "cagr": 0.3134480270797426,
+        "max_drawdown": -0.12568252670739455,
+        "sharpe": 1.2738234844093657,
+        "sortino": 0.3943795313221533,
+        "calmar": 2.493966626001169,
         "win_rate": 1.0,
         "profit_factor": null,
         "avg_r": 2.9225893545043937,
         "expectancy_r": 2.9225893545043937,
         "best_r": 2.9225893545043937,
         "worst_r": 2.9225893545043937,
-        "total_fees": 49.184476386534435,
+        "total_fees": 49.18447638653445,
         "total_funding": 0.0,
         "avg_bars_held": 63.0,
         "liquidations": 0,
-        "exposure": 0.024764150943396228
+        "exposure": 0.024705882352941175
       },
       "curve": {
         "dates": [
@@ -20043,7 +20091,13 @@
           "2026-12-23 16:00",
           "2026-12-23 20:00",
           "2026-12-24 00:00",
-          "2026-12-24 04:00"
+          "2026-12-24 04:00",
+          "2026-12-24 08:00",
+          "2026-12-24 12:00",
+          "2026-12-24 16:00",
+          "2026-12-24 20:00",
+          "2026-12-25 00:00",
+          "2026-12-25 04:00"
         ],
         "equity": [
           10000.0,
@@ -21497,6 +21551,12 @@
           14063.0,
           14495.26,
           14516.79,
+          13736.56,
+          13736.56,
+          13736.56,
+          13736.56,
+          13736.56,
+          13736.56,
           13736.56,
           13736.56,
           13736.56,
